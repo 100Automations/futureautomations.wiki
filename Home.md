@@ -8,18 +8,18 @@ Submit your idea for an automation here!
 
 ### Want to build automations?
 Help an existing automation
-* [Contribute to an automation button 1](CardsFilteredHelp)
+* [Contribute to an automation button 1](#CardsFilteredHelp)
 * [Contribute to an automation button 2](Howtocontribute)
 
 Find an automation to build
-* [Build an automation button 1](CardsFilteredBuild)
+* [Build an automation button 1](#CardsFilteredBuild)
 * [Build an automation button 2](Howtobuild)
 
 Build your own automation
 * [Build your own automation button](Howtobuild)
 
 Learn more
-* [Learn more button 1](GuidesSection)
+* [Learn more button 1](#GuidesSection)
 * [Learn more button 2](GuidesPage)
 
 <a="CardsFilteredHelp"></a>
