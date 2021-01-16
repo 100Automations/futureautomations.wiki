@@ -26,19 +26,19 @@ Learn more
 ***
 
 
-<a name="CardsFilteredHelp">
-### Automations Filtered by the type of help they need</a>
+<a name="CardsFilteredHelp"></a>
+### Automations Filtered by the type of help they need
 
 
 ***
 
 
-<a name="CardsFilteredBuild">
-### Automations Filter by needing a builder</a>
+<a name="CardsFilteredBuild"></a>
+### Automations Filter by needing a builder
 
 
 ***
 
 
-<a name="GuidesSection">
-### List of Guides</a)
+<a name="GuidesSection"></a>
+### List of Guides
