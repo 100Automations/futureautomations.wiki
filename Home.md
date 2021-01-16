@@ -22,11 +22,11 @@ Learn more
 * [Learn more button 1](#GuidesSection)
 * [Learn more button 2](GuidesPage)
 
-<a="CardsFilteredHelp"></a>
-## Automations Filtered by the type of help they need
+<a="CardsFilteredHelp">
+### Automations Filtered by the type of help they need</a>
 
-<a="CardsFilteredBuild"></a>
-## Automations Filter by needing a builder
+<a="CardsFilteredBuild">
+### Automations Filter by needing a builder</a>
 
-<a="GuidesSection"></a)
-## List of Guides
+<a="GuidesSection">
+### List of Guides</a)
