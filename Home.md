@@ -23,10 +23,10 @@ Learn more
 * [Learn more button 2](GuidesPage)
 
 <a="CardsFilteredHelp"></a>
-### Automations Filtered by the type of help they need
+## Automations Filtered by the type of help they need
 
 <a="CardsFilteredBuild"></a>
-### Automations Filter by needing a builder
+## Automations Filter by needing a builder
 
 <a="GuidesSection"></a)
-### List of Guides
+## List of Guides
