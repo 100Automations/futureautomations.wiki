@@ -2,7 +2,7 @@ Welcome to the futureautomations wiki! This is where the workflow for the 100 Au
 
 ### 100 Automations
 What is 100 Automations? We are building automations and microservices that improve open source development to assist the wider Civic Tech community. We welcome ideas in all stages - connect with us and let’s build 100 automations!
-[How to Contribute](Overview)
+[How to Contribute](Overview for Creators)
 
 ***
 ### Automations List
