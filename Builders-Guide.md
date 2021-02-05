@@ -20,3 +20,9 @@ Inevitably with the creation process, there are times when an automation has alr
 ![Future Automations Workflow_Will Not Be Worked On](https://user-images.githubusercontent.com/61798667/106541834-af2eff00-64d0-11eb-9f1d-16143363b6a4.jpg)
 
 If you are ready to start building an automation, lets go pick out an idea from the [Prioritized Backlog](https://github.com/100Automations/futureautomations/projects/1#column-9876973)
+
+***
+
+If you have your own idea, read "Have an idea for an automation?"
+Include more information about the process of selecting an idea etc
+If you are looking for an something to build, we have a list of peer-reviewed automation proposals available for your selection [here](https://github.com/100Automations/futureautomations/projects/1#column-9876973)
