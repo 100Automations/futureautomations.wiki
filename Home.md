@@ -1,44 +1,38 @@
 Welcome to the futureautomations wiki! This is where the workflow for the 100 Automations website is happening.
 
-### Have an idea? 
-Submit your idea for an automation here!
-* [Submit an idea button 1](https://github.com/100Automations/Website/blob/master/_guides/self-evaluating-new-automation-idea.md)
-* [Submit an idea button 2](https://github.com/100Automations/futureautomations/)
-* [Submit an idea button 3](https://github.com/100Automations/futureautomations/projects/1)
+### 100 Automations
+What is 100 Automations? We are building automations and microservices that improve open source development to assist the wider Civic Tech community. We welcome ideas in all stages - connect with us and let’s build 100 automations!
+[How to Contribute](Overview)
 
-### Want to build automations?
-Help an existing automation
-* [Contribute to an automation button 1](#CardsFilteredHelp)
-* [Contribute to an automation button 2](Howtocontribute)
+***
+### Automations List
+See an automation you could use? Find out how to use it here
+[Use an Automation]()
 
-Find an automation to build
-* [Build an automation button 1](#CardsFilteredBuild)
-* [Build an automation button 2](Howtobuild)
+Need to better understand the cards? Read our card guide here
+[Anatomy of Automation Card]()
 
-Build your own automation
-* [Build your own automation button](Howtobuild)
-
-Learn more
-* [Learn more button 1](#GuidesSection)
-* [Learn more button 2](GuidesPage)
-
+#### THIS IS WHERE AUTOMATION CARDS LIVE
 
 ***
 
+### Want to Build an Automation?
+You can help build automations that are at different phases and find opportunities that suit your level:
+- You have your own idea and you want to build it yourself
+- You want to build an automation from scratch but don’t have your own idea
+- You want to contribute to an automation that’s already being developed
 
-<a name="CardsFilteredHelp"></a>
-### Automations Filtered by the type of help they need
+* [Build Your Own Automation]()
 
+* [Build From Automations Log]()
+
+* [Improve An Automation]()
 
 ***
 
+### THIS IS WHERE GUIDE CARDS LIVE
 
-<a name="CardsFilteredBuild"></a>
-### Automations Filter by needing a builder
+Looking for a guide you can't find? 
 
+[Suggest a guide]()
 
-***
-
-
-<a name="GuidesSection"></a>
-### List of Guides
