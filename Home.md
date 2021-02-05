@@ -22,11 +22,11 @@ You can help build automations that are at different phases and find opportuniti
 - You want to build an automation from scratch but don’t have your own idea
 - You want to contribute to an automation that’s already being developed
 
-* [Build Your Own Automation]()
+* [Build Your Own Automation](Ideators-Guide)
 
-* [Build From Automations Log]()
+* [Build From Automations Log](Builders-Guide)
 
-* [Improve An Automation]()
+* [Improve An Automation](Contributors-Guide)
 
 ***
 
