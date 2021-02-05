@@ -8,10 +8,9 @@ What is 100 Automations? We are building automations and microservices that impr
 
 ### [Automations List](#Automations-List)
 See an automation you could use? Find out how to use it here
-[Use an Automation]()
+[Use an Automation](Use-An-Automation)
 
-Need to better understand the cards? Read our card guide here
-[Anatomy of Automation Card]()
+Need to better understand the automations? [Read more here](Contributors-Guide)
 
 #### THIS IS WHERE AUTOMATION CARDS LIVE
 
