@@ -23,4 +23,5 @@ Once an automation proposal is completed for pre-development requirements, it mo
 * Disclaimer - Once you submit an idea and we do a peer review on it, you agree to the work that is done and will host it here on 100 automations (Check with legal on terms and conditions needed)
 * For non developers, have a warning that click the button will go to GitHub and explain how to fill it in.
 
-Ready to submit your idea? [Click here to get started](https://github.com/100Automations/futureautomations/issues/new?assignees=&labels=documentation%2C+review&template=-automation-proposal.md&title=%5BAutomation+Name%5D+Proposal)
+Ready to submit your idea? [Click here to submit your idea for peer review](https://github.com/100Automations/futureautomations/issues/new?assignees=&labels=documentation%2C+review&template=-automation-proposal.md&title=%5BAutomation+Name%5D+Proposal)
+Automation Idea approved? [Click here to find out how to start building your automation]
