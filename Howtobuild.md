@@ -1,1 +1,0 @@
-This will be a guide on how to build either your own or someone else's idea
