@@ -12,7 +12,7 @@ See an automation you could use? Find out how to use it here
 
 Need to better understand the automations? [Read more here](Contributors-Guide)
 
-#### THIS IS WHERE AUTOMATION CARDS LIVE
+### THIS IS WHERE AUTOMATION CARDS LIVE
 
 ***
 
