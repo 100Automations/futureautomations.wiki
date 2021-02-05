@@ -1,7 +1,7 @@
 There are many ways to contribute to the 100 Automations project. Whether you have an excellent idea but don't know how to build, or you have an automation that needs improvement, or you have an idea and are excited to build it here. We have something for you.
 
 
-If you have an idea start by reading our [Ideators Guide](Ideators Guide)
+If you have an idea start by reading our [Ideators Guide](Ideators-Guide)
 
 If you are interested in building an automation that has already been vetted by our team, take a look at our [Builders Guide]().
 
