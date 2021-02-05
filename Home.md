@@ -5,7 +5,8 @@ What is 100 Automations? We are building automations and microservices that impr
 [How to Contribute](Overview-for-Creators)
 
 ***
-### Automations List
+
+### [Automations List](#Automations-List)
 See an automation you could use? Find out how to use it here
 [Use an Automation]()
 
