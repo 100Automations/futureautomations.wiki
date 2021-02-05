@@ -24,4 +24,5 @@ Once an automation proposal is completed for pre-development requirements, it mo
 * For non developers, have a warning that click the button will go to GitHub and explain how to fill it in.
 
 Ready to submit your idea? [Click here to submit your idea to our team](https://github.com/100Automations/futureautomations/issues/new?assignees=&labels=documentation%2C+review&template=-automation-proposal.md&title=%5BAutomation+Name%5D+Proposal)
+
 Automation Idea approved? [Click here to find out how to start building your automation](Builders-Guide)
