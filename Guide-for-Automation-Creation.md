@@ -1,4 +1,5 @@
 # The Automation Creation Workflow at 100 Automations
+
 We have created a workflow tool in GitHub in the form of the [Future Automations project board](https://github.com/100Automations/futureautomations/projects/1) to help ideators, creators, and developers bring ideas and automations to life at whatever stage.
 
 Central to developing those automations is the [Automation Proposal template](https://github.com/100Automations/futureautomations/issues/new?assignees=&labels=documentation%2C+review&template=-automation-proposal.md&title=%5BAutomation+Name%5D+Proposal) that we've created to help you take the automation from idea to development to completion.
