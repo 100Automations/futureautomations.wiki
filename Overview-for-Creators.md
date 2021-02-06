@@ -7,3 +7,8 @@ If you are interested in building an automation that has already been vetted by 
 
 If you just want to contribute to an existing automation, here is how you can do so. [Contributors Guide](Contributors-Guide)
 
+***
+
+Expand this page to include more information. Add sub sections for each of the guides so people can better navigate the guides. 
+
+
