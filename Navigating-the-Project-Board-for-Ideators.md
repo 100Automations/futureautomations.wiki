@@ -1,4 +1,4 @@
-### Ideators Guide
+### Navigating the Project Board - For Ideators
 
 ## The New Ideas Ice Box
 If you have a new idea even in the form of a passing thought, create an issue card and put it here. Don't know what makes a good automation? Don't worry, we've got [a guide to help you](https://github.com/100Automations/Website/blob/master/_guides/self-evaluating-new-automation-idea.md).
